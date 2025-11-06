@@ -1,0 +1,141 @@
+:root {
+  --dynamic-nav-color: #ffdd40;
+  --dynamic-nav-contrast: #000000;
+}
+
+/* NAVBAR WRAPPER */
+.navbar {
+  height: 80px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 22px;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  background: linear-gradient(90deg, var(--dynamic-nav-color), rgba(0,0,0,0.05));
+  border-bottom: 2px solid rgba(0,0,0,0.1);
+  transition: background 2s ease;
+
+  /* LEFT SIDE */
+  .navbar-left {
+    display: flex;
+    align-items: center;
+    gap: 1.8rem;
+
+    /* Floating React logo */
+    .floating-react-logo {
+      font-size: 2.8rem;
+  color: var(--dynamic-nav-contrast);
+  position: relative;
+  animation: orbitCircle 6s linear infinite;
+    }
+  }
+
+  
+  @keyframes orbitCircle {
+  0%   { transform: rotate(0deg) translateX(14px) rotate(0deg); }
+  100% { transform: rotate(360deg) translateX(14px) rotate(-360deg); }
+}
+
+  /* MENU */
+  .nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 1.4rem;
+
+    .nav-item .nav-link {
+      font-size: 1.6rem;
+      color: var(--dynamic-nav-contrast);
+      text-decoration: none;
+      padding-bottom: 5px;
+      transition: 0.3s;
+    }
+
+    /* ✅ ACTIVE UNDERLINE */
+    .nav-item.active .nav-link {
+      border-bottom: 3px solid var(--dynamic-nav-contrast);
+    }
+  }
+
+  /* RIGHT SIDE */
+  .navbar-right {
+    display: flex;
+    align-items: center;
+    gap: 1.8rem;
+
+    /* ✅ Smooth scrolling deep-blue tech icons */
+    .tech-scroll {
+      display: flex;
+      gap: 1.4rem;
+      animation: scrollHorizontal 14s linear infinite;
+      white-space: nowrap;
+    }
+
+    @keyframes scrollHorizontal {
+      0%   { transform: translateX(40px); }
+      100% { transform: translateX(-80px); }
+    }
+
+    .tech-icon {
+      font-size: 2.2rem;
+      color: #0033ff; /* Deep glossy blue */
+      filter: drop-shadow(0 0 10px rgba(0, 51, 255, 0.5));
+      transition: transform .35s;
+    }
+
+    .tech-icon:hover {
+      transform: scale(1.25);
+    }
+
+    /* Profile Hexagon */
+    .hexagon {
+      width: 64px;
+      height: 64px;
+      clip-path: polygon(25% 6%, 75% 6%, 100% 50%, 75% 94%, 25% 94%, 0 50%);
+      overflow: hidden;
+      border: 2px solid rgba(255,255,255,0.12);
+      background: rgba(255,255,255,0.1);
+      transition: transform .5s;
+
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      &:hover {
+        transform: scale(1.06);
+      }
+    }
+
+    /* Mobile icon */
+    .hamburger {
+      display: none;
+      color: var(--dynamic-nav-contrast);
+      cursor: pointer;
+    }
+  }
+
+  /* RESPONSIVE MENU */
+  @media (max-width: 768px) {
+    .navbar-right .tech-scroll { display: none; }
+    .navbar-right .hexagon { display: none; }
+    .navbar-right .hamburger { display: block; }
+
+    .nav-menu {
+      position: absolute;
+      top: 80px;
+      left: -120%;
+      width: 100%;
+      flex-direction: column;
+      background: #000;
+      padding: 2rem;
+      transition: left .4s ease;
+    }
+
+    .nav-menu.open { left: 0; }
+
+    .nav-menu .nav-link { color: #fff; }
+  }
+}

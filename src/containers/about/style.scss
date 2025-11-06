@@ -1,0 +1,88 @@
+.about-wrapper {
+  min-height: calc(100vh - 80px);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 4rem 6rem;
+  color: var(--dynamic-nav-contrast);
+}
+
+.about-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex: 1;
+}
+
+/* LEFT SECTION TEXT */
+.about-left {
+  flex: 1;
+  padding-right: 3rem;
+}
+
+/* ✅ Smooth Fade-in Glow for Heading */
+.about-left h1 {
+  font-size: 3.2rem;
+  font-weight: 700;
+  margin-bottom: 1.8rem;
+  color: #ffffff;
+  animation: glowText 3s ease-in-out infinite alternate;
+}
+
+/* Glow Animation */
+@keyframes glowText {
+  0% { color: #5d1717; }
+  100% { color: #ffffff; }
+}
+
+/* ✅ Paragraph Improvement */
+.about-left p {
+  font-size: 1.35rem;         /* ~22px */
+  line-height: 1.65;
+  font-weight: 500;           /* slightly bold */
+  text-align: justify;        /* ✅ proper alignment */
+  color: #0a0909;
+  margin-bottom: 1.2rem;
+  word-spacing: 2px;          /* Better spacing */
+  letter-spacing: 0.3px;
+}
+
+/* Highlight Tech Stack Text */
+.highlight {
+  margin-top: 1.8rem;
+  font-size: 1.45rem;
+  color: #66fcf1;
+  font-weight: 600;
+  text-align: justify;
+}
+
+.about-right {
+  flex: 0 0 360px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ✅ Responsive Style */
+@media (max-width: 900px) {
+  .about-content {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+
+  .about-right {
+    margin-bottom: 2rem;
+  }
+
+  .about-left {
+    padding-right: 0;
+  }
+
+  .about-left p {
+    text-align: center;
+  }
+
+  .highlight {
+    text-align: center;
+  }
+}

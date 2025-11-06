@@ -1,0 +1,16 @@
+.main-footer {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.05);
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(8px);
+  padding: 1.2rem 0;
+  text-align: center;
+  position: relative;
+  z-index: 5;
+
+  .footer-content {
+    font-size: 1rem;
+    font-weight: 400;
+    color: black;
+  }
+}

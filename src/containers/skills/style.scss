@@ -1,0 +1,166 @@
+.skills-wrapper {
+   padding: 4rem 6rem;
+  color: #000;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  transition: background 3s ease-in-out;
+  animation: colorFade 55s infinite alternate ease-in-out;
+}
+
+/* 🌈 55 Soft Color Light Background Animation */
+@keyframes colorFade {
+  0%   { background-color: #e3f2fd; } /* Light Blue */
+  5%   { background-color: #e8f5e9; } /* Mint */
+  10%  { background-color: #fff8e1; } /* Cream Yellow */
+  15%  { background-color: #fce4ec; } /* Soft Pink */
+  20%  { background-color: #ede7f6; } /* Lavender */
+  25%  { background-color: #e0f7fa; } /* Teal Ice */
+  30%  { background-color: #fff3e0; } /* Peach */
+  35%  { background-color: #f3e5f5; } /* Light Purple */
+  40%  { background-color: #f1f8e9; } /* Apple Mist */
+  45%  { background-color: #e8eaf6; } /* Pale Indigo */
+  50%  { background-color: #f9fbe7; } /* Lemon Mist */
+  55%  { background-color: #e8f0fe; } /* Very Soft Azure */
+  60%  { background-color: #fef3f8; } /* Blush White */
+  65%  { background-color: #f2fbf5; } /* Pale Mint White */
+  70%  { background-color: #fdf7f2; } /* Soft Apricot White */
+  75%  { background-color: #f6f0ff; } /* Cloud Purple */
+  80%  { background-color: #eefcff; } /* Ice Glacier */
+  85%  { background-color: #fefae0; } /* Sand White */
+  90%  { background-color: #fff0f3; } /* Rose Water */
+  95%  { background-color: #ebfffa; } /* Aqua Cotton */
+  100% { background-color: #e3f2fd; } /* Back to Light Blue */
+}
+
+
+.skills-title {
+  font-size: 4rem;
+  text-align: center;
+  font-weight: 700;
+  margin-bottom: 3rem;
+  animation: fadeGlow 2s infinite alternate;
+}
+
+@keyframes fadeGlow {
+  0% { opacity: .5; }
+  100% { opacity: 1; }
+}
+
+.skills-area {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* FLOATING WORDS / ICONS */
+.float-skill-box {
+  width: 50%;
+  height: 420px;
+  position: relative;
+  pointer-events: none;
+}
+
+.float-item {
+  position: absolute;
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #000;
+  text-align: center;
+}
+
+.float-item svg {
+  font-size: 3.8rem;
+  background: linear-gradient(90deg, #0033cc, #005eff, #0091ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* SPREAD ICONS — no overlap */
+.float-item:nth-child(1)  { top: 10%; left: 5%; }
+.float-item:nth-child(2)  { top: 0%; left: 35%; }
+.float-item:nth-child(3)  { top: 20%; left: 60%; }
+.float-item:nth-child(4)  { top: 45%; left: 10%; }
+.float-item:nth-child(5)  { top: 50%; left: 50%; }
+.float-item:nth-child(6)  { top: 75%; left: 25%; }
+.float-item:nth-child(7)  { top: 70%; left: 65%; }
+.float-item:nth-child(8)  { top: 85%; left: 40%; }
+.float-item:nth-child(9)  { top: 30%; left: 80%; }
+.float-item:nth-child(10) { top: 60%; left: 80%; }
+.float-item:nth-child(11) { top: 85%; left: 5%; }
+
+
+.float-item:nth-child(1) svg { color: #e91e63; }   /* Java - Pink */
+.float-item:nth-child(2) svg { color: #4caf50; }   /* Spring Boot - Green */
+.float-item:nth-child(3) svg { color: #ff9800; }   /* Hibernate - Orange */
+.float-item:nth-child(4) svg { color: #2196f3; }   /* MySQL - Blue */
+.float-item:nth-child(5) svg { color: #61dafb; }   /* React JS - Baby Blue */
+.float-item:nth-child(6) svg { color: #f7df1e; }   /* JavaScript - Yellow */
+.float-item:nth-child(7) svg { color: #ff5722; }   /* HTML - Orange Red */
+.float-item:nth-child(8) svg { color: #2965f1; }   /* CSS - Strong Blue */
+.float-item:nth-child(9) svg { color: #000000; }   /* GitHub - Black */
+.float-item:nth-child(10) svg { color: #3776ab; }  /* Python - Blue */
+.float-item:nth-child(11) svg { color: #a8b9cc; }  /* C Language - Grayish Blue */
+
+.float-item span {
+  display: block;
+  margin-top: 6px;
+  color: #000; /* Bold text remains black */
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+/* RIGHT PROGRESS BARS */
+.progress-section {
+  width: 45%;
+}
+
+.progress-item {
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+}
+
+.label {
+  width: 150px;
+  font-weight: 700;
+  font-size: 1.5rem;
+}
+
+.bar {
+  flex: 1;
+  height: 12px;
+  background: #d9d9d9;
+  border-radius: 6px;
+  overflow: hidden;
+  margin: 0 12px;
+}
+
+.fill {
+  height: 100%;
+  background: linear-gradient(90deg, #0026ff, #0051ff, #007aff);
+  border-radius: 6px;
+}
+
+.percentage {
+  width: 50px;
+  font-weight: 700;
+  font-size: 1.3rem;
+}
+
+/* Responsiveness */
+@media (max-width: 900px) {
+  .skills-area {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .float-skill-box {
+    width: 100%;
+    height: 320px;
+    margin-bottom: 3rem;
+  }
+
+  .progress-section {
+    width: 100%;
+  }
+}

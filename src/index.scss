@@ -1,0 +1,31 @@
+/* 🌈 Global Smooth Animated Background */
+.page-background {
+  min-height: 100vh;
+  width: 100%;
+  animation: colorFade 55s infinite alternate ease-in-out;
+}
+
+/* ✅ Same multi-color fade animation */
+@keyframes colorFade {
+  0%   { background-color: #e3f2fd; }
+  5%   { background-color: #e8f5e9; }
+  10%  { background-color: #fff8e1; }
+  15%  { background-color: #fce4ec; }
+  20%  { background-color: #ede7f6; }
+  25%  { background-color: #e0f7fa; }
+  30%  { background-color: #fff3e0; }
+  35%  { background-color: #f3e5f5; }
+  40%  { background-color: #f1f8e9; }
+  45%  { background-color: #e8eaf6; }
+  50%  { background-color: #f9fbe7; }
+  55%  { background-color: #e8f0fe; }
+  60%  { background-color: #fef3f8; }
+  65%  { background-color: #f2fbf5; }
+  70%  { background-color: #fdf7f2; }
+  75%  { background-color: #f6f0ff; }
+  80%  { background-color: #eefcff; }
+  85%  { background-color: #fefae0; }
+  90%  { background-color: #fff0f3; }
+  95%  { background-color: #ebfffa; }
+  100% { background-color: #e3f2fd; }
+}

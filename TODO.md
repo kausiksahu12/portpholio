@@ -1,0 +1,5 @@
+- [ ] Change navbar background to yellow
+- [ ] Add horizontal line (bottom border)
+- [ ] Reposition React logo to the right
+- [ ] Ensure logo is yellow
+- [ ] Verify hover underline effect

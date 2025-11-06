@@ -1,0 +1,55 @@
+.resume-wrapper {
+  display: flex;
+  justify-content: center;
+  background: linear-gradient(to right, #d9e7ff, #e8f1ff);
+  padding: 3rem 0;
+  min-height: calc(100vh - 80px);
+}
+
+/* A4 Paper style */
+.resume-paper {
+  width: 800px;
+  background: #ffffff;
+  padding: 40px 55px;
+  border-radius: 6px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.15);
+  line-height: 1.5;
+  font-size: 18px;
+  text-align: justify;
+  color: #000;
+}
+
+/* Name */
+.resume-name {
+  text-align: center;
+  font-size: 32px;
+  font-weight: 700;
+}
+
+/* Contact */
+.resume-contact {
+  text-align: center;
+  margin-top: 6px;
+  font-size: 15px;
+  color: #444;
+}
+
+/* Section Title */
+.section-title {
+  margin-top: 26px;
+  font-size: 22px;
+  font-weight: 700;
+  color: #0033cc;
+}
+
+/* Bullet List */
+.resume-list {
+  margin-left: 20px;
+  margin-top: 6px;
+}
+
+.project-title {
+  margin-top: 10px;
+  font-weight: 600;
+  font-size: 18px;
+}
